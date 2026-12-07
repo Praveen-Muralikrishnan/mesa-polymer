@@ -1,0 +1,31 @@
+REMARK   1 CREATED WITH OPENMM 7.7, 2023-06-16 by Praveen Muralikrishnan
+CRYST1   68.500   68.500   68.500  90.00  90.00  90.00 P 1           1 
+MODEL        1
+HETATM    1  cx1 Pol A   1      24.754  28.294  31.436  1.00  0.00      A    N  
+HETATM    2  cx2 Pol A   1      26.204  27.993  31.730  1.00  0.00      A    N  
+HETATM    3  cx1 Pol A   2      27.028  28.605  30.560  1.00  0.00      A    N  
+HETATM    4  cx2 Pol A   2      28.550  28.307  30.586  1.00  0.00      A    N  
+HETATM    5  cx1 Pol A   3      29.329  29.101  29.549  1.00  0.00      A    N  
+HETATM    6  cx2 Pol A   3      30.301  30.100  30.213  1.00  0.00      A    N  
+HETATM    7  cx1 Pol A   4      30.836  31.168  29.244  1.00  0.00      A    N  
+HETATM    8  cx2 Pol A   4      31.229  32.462  29.935  1.00  0.00      A    N  
+HETATM    9  cx1 Pol A   5      31.972  33.517  29.073  1.00  0.00      A    N  
+HETATM   10  cx2 Pol A   5      32.734  34.489  29.942  1.00  0.00      A    N  
+HETATM   11  cx1 Pol A   6      34.218  34.109  30.184  1.00  0.00      A    N  
+HETATM   12  cx2 Pol A   6      34.438  34.562  31.631  1.00  0.00      A    N  
+HETATM   13  cx1 Pol A   7      35.626  35.440  31.788  1.00  0.00      A    N  
+HETATM   14  cx2 Pol A   7      35.686  35.831  33.249  1.00  0.00      A    N  
+HETATM   15  cx1 Pol A   8      36.604  37.032  33.436  1.00  0.00      A    N  
+HETATM   16  cx2 Pol A   8      35.864  37.970  34.354  1.00  0.00      A    N  
+HETATM   17  cx1 Pol A   9      36.726  39.078  34.915  1.00  0.00      A    N  
+HETATM   18  cx2 Pol A   9      36.774  39.235  36.425  1.00  0.00      A    N  
+HETATM   19  cx1 Pol A  10      37.838  38.300  37.123  1.00  0.00      A    N  
+HETATM   20  cx2 Pol A  10      38.409  38.854  38.444  1.00  0.00      A    N  
+HETATM   21  cx1 Pol A  11      37.845  37.959  39.591  1.00  0.00      A    N  
+HETATM   22  cx2 Pol A  11      38.858  37.896  40.750  1.00  0.00      A    N  
+HETATM   23  cx1 Pol A  12      38.655  36.589  41.538  1.00  0.00      A    N  
+HETATM   24  cx2 Pol A  12      39.944  35.837  41.508  1.00  0.00      A    N  
+HETATM   25  cx1 Pol A  13      39.590  34.354  41.200  1.00  0.00      A    N  
+HETATM   26  cx2 Pol A  13      40.483  33.418  42.098  1.00  0.00      A    N  
+TER      27      Pol A  13
+ENDMDL
